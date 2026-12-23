@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAIL, Statistical Artificial Intelligence Lab</title>
+  <meta name="claude:search" content="Website of the Statistical Artificial Intelligence Lab (SAIL) at Worcester Polytechnic Institute: Bayesian inference and diffusion-based generative models. White, crimson and slate, with a small diffusion sampler that draws the lab’s sail.">
+  <meta name="description" content="Website of the Statistical Artificial Intelligence Lab (SAIL) at Worcester Polytechnic Institute: Bayesian inference and diffusion-based generative models. White, crimson and slate, with a small diffusion sampler that draws the lab’s sail.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Content</a>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/img/sail-mark.png" alt="" width="280" height="228">SAIL</a>
+    <nav aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="people.html">People</a>
+      <a href="mqp.html">MQP</a>
+      <a href="publications.html">Publications</a>
+      <a href="tools.html">Tools</a>
+      <a href="resources.html">Resources</a>
+      <a href="join.html">Join</a>
+    </nav>
+  </header>
+
+  <main id="main" class="even">
+    <section class="open">
+      <div>
+        <h1>Statistical Artificial Intelligence Lab</h1>
+        <p>Bayesian inference and generative modeling, from mathematical foundations to scientific discovery.</p>
+        <p class="place">Worcester Polytechnic Institute</p>
+        <div class="acts"><a class="btn" href="research.html">See Our Research</a><a class="btn line" href="join.html">Join the Lab</a></div>
+      </div>
+      <figure class="sampler">
+        <canvas id="sail-canvas" role="img" aria-label="A cloud of random dots that gathers into the SAIL sailboat mark"></canvas>
+        <div class="dial">
+          <label for="sail-dial">Noise</label>
+          <input id="sail-dial" type="range" min="0" max="100" step="any" value="0" aria-label="Sampling time, from noise to data">
+          <span>Data</span>
+          <button id="sail-again" type="button">New Sample</button>
+        </div>
+        <figcaption>A diffusion model running in your browser. Each dot starts as noise and follows the exact score to our sail. Its color shows which part it is likely to join.</figcaption>
+      </figure>
+    </section>
+
+    <section class="band" id="about">
+      <h2>About SAIL</h2>
+      <p>SAIL studies the mathematical, statistical, and computational foundations of artificial intelligence, with an emphasis on Bayesian inference and diffusion-based generative models. We bring together probability theory, stochastic processes, dynamical systems, and statistical machine learning to understand how generative models learn complex distributions, how their sampling processes behave, and how learned models can serve as components of principled statistical inference.</p>
+      <p class="aim">Our aim is to develop methods that are mathematically well-founded, computationally tractable, and useful on hard scientific problems.</p>
+    </section>
+
+    <section class="band">
+      <h2>Research Directions</h2>
+      <div class="dirs">
+        <a href="research.html#stability">
+          <img src="assets/img/direction-stability-thumb.png" alt="">
+          <div><h3>Stability and Dynamics of Diffusion Sampling</h3><p>How diffusion models behave along their sampling trajectories, and how to design samplers that are provably stable.</p></div>
+        </a>
+        <a href="research.html#inverse">
+          <img src="assets/img/direction-inverse-thumb.png" alt="">
+          <div><h3>Bayesian Inference and Inverse Problems with Learned Priors</h3><p>How learned generative priors combine with measurement models to recover latent structure from incomplete, noisy, and indirect observations.</p></div>
+        </a>
+        <a href="research.html#discrete">
+          <img src="assets/img/direction-constrained-thumb.png" alt="">
+          <div><h3>Discrete and Constrained Generative Models</h3><p>Mathematical and computational methods for diffusion in discrete and structured spaces, particularly graphs and molecules.</p></div>
+        </a>
+        <a href="research.html#geometry">
+          <img src="assets/img/direction-spectral-thumb.png" alt="">
+          <div><h3>Geometry, Spectral Structure, and Generalization</h3><p>What diffusion models learn and why they generalize, through the spectral structure of diffusion and the geometry of data.</p></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="band pair">
+      <div>
+        <h2>News</h2>
+        <!-- To add a news item, copy one <li> line and put it at the top. -->
+        <ul class="news">
+          <li><time>2026</time><span><a href="files/lucid-icassp-2027-submitted.pdf">LUCID</a> submitted to ICASSP 2027.</span></li>
+          <li><time>2026</time><span><a href="https://arxiv.org/abs/2610.27030">Hilbert-Scale Stability paper</a> at Asilomar.</span></li>
+          <li><time>2026</time><span><a href="https://arxiv.org/abs/2605.22851">VAMP-Diff</a> posted on arXiv.</span></li>
+          <li><time>2025</time><span><a href="https://ieeexplore.ieee.org/abstract/document/11443761">Lineage Diffusion Models</a> at Asilomar.</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>People</h2>
+        <div class="lead-person">
+          <img src="assets/moraffah.jpg" alt="Bahman Moraffah" width="450" height="570">
+          <div><h3>Bahman Moraffah</h3><p class="role">Principal Investigator</p></div>
+        </div>
+        <p>The lab brings together Ph.D. students, M.S. students, undergraduates, and summer interns.</p>
+        <p><a href="people.html">Meet the Lab</a></p>
+      </div>
+    </section>
+  </main>
+
+  <svg class="wave crest" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#8c0410" d="M0 92C170 28 330 14 520 44S900 104 1200 8V140H0Z"/>
+    <path fill="#fff" d="M0 104C180 44 340 34 520 60S900 118 1200 30V140H0Z"/>
+    <path fill="#333b45" d="M0 112C190 60 350 52 530 74S900 124 1200 44V140H0Z"/>
+  </svg>
+  <footer>
+    <p><strong>Statistical Artificial Intelligence Lab</strong><br>Department of Computer Science, Data Science, and Artificial Intelligence<br><a href="https://www.wpi.edu">Worcester Polytechnic Institute</a></p>
+    <p>Unity Hall 453<br>100 Institute Road<br>Worcester, MA 01609</p>
+    <p><a href="mailto:bmoraffah@wpi.edu">bmoraffah@wpi.edu</a><br><a href="https://github.com/sail-lab-wpi">GitHub</a><br><a href="https://bmoraffa.github.io/">Bahman Moraffah’s Website</a></p>
+  </footer>
+  <script src="assets/sail-points.js"></script>
+  <script src="assets/sampler.js"></script>
+</body>
+</html>

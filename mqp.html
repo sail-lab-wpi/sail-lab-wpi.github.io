@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAIL Major Qualifying Projects</title>
+  <meta name="claude:search" content="The four Major Qualifying Projects of the Statistical Artificial Intelligence Lab at WPI: COMPASS, SiteForge AI, self-explanations of language models, and SignalOps AI, with their student teams and co-advisors.">
+  <meta name="description" content="The four Major Qualifying Projects of the Statistical Artificial Intelligence Lab at WPI: COMPASS, SiteForge AI, self-explanations of language models, and SignalOps AI, with their student teams and co-advisors.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Content</a>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/img/sail-mark.png" alt="" width="280" height="228">SAIL</a>
+    <nav aria-label="Main">
+      <a href="research.html">Research</a>
+      <a href="people.html">People</a>
+      <a href="mqp.html" aria-current="page">MQP</a>
+      <a href="publications.html">Publications</a>
+      <a href="tools.html">Tools</a>
+      <a href="resources.html">Resources</a>
+      <a href="join.html">Join</a>
+    </nav>
+  </header>
+
+  <main id="main" class="even">
+    <section class="band title">
+      <h1>Major Qualifying Projects</h1>
+      <p>Capstone projects by teams of WPI undergraduates working with SAIL.</p>
+    </section>
+
+    <section class="band projects-band">
+      <div class="projects">
+        <article class="project" id="compass">
+          <img src="assets/img/project-compass.jpg" alt="A wooden terrain model with two paths, one red and one blue, that start together, pass on opposite sides of a hill, and meet again, with a compass beside it" width="1500" height="1000">
+          <div>
+            <h3><a href="https://sail-lab-wpi.github.io/compass">COMPASS, Comparing Model Paths for Sample Stability</a></h3>
+            <p class="team">Alden Lo, Jennifer Yuan, Max Hunt<br>Co-advised with Professor Oren Mangoubi, <span class="nb">2026–2027</span></p>
+            <p>A diffusion model builds a sample through many small refinement steps, starting from noise and gradually shaping it into something realistic. This project asks a question that matters for anyone who wants generative AI to be dependable. When the model gives a good answer, does it get there in a consistent way, or does the internal generation path shift in ways that make the behavior hard to predict? Students study the probability view of diffusion and the continuous-time perspective through stochastic differential equations, tie that back to the discrete procedures people implement in code, and use computation to check their reasoning on controlled examples.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/img/project-siteforge.jpg" alt="A laptop showing the website of a small bakery, next to a screen that lists the agents building it" width="1500" height="1000">
+          <div>
+            <h3>SiteForge AI, Multi-Agent LLMs Website Generation for Small Business</h3>
+            <p class="team">Emily Booker, Natalie Prezhdo<br>Co-advised with Professor Seyed Zekavat, <span class="nb">2026–2027</span></p>
+            <p>SiteForge AI is a multi-agent system powered by large language models for the automated generation of small business websites. Unlike single-prompt website generation, the system decomposes the task into specialized roles, including planning, content creation, design, code generation, SEO optimization, and quality assurance. The project compares the multi-agent approach with a single-agent baseline on completeness, usability, content quality, and user satisfaction.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/img/project-explanations.jpg" alt="A printed loan decision. The model says it relied on credit cards and income, while a magnifying glass shows that the time of day was the real driver" width="1500" height="1000">
+          <div>
+            <h3>Do Self-Explanations Reveal the Real Drivers of Decisions?</h3>
+            <p class="team">Connor Daniel, Owen Walpole<br>Co-advised with Professor Raha Moraffah, <span class="nb">2026–2027</span></p>
+            <p>When a language model explains its own decision, does the explanation reflect what actually drove that decision? A model can give reasons that sound convincing and still leave out the part of the input that changed its answer. This matters whenever people rely on the explanation to judge the decision, as in a loan application. This project compares the reasons a model gives with what really influences its decisions, and studies when self-explanations can be trusted and when they cannot.</p>
+          </div>
+        </article>
+        <article class="project">
+          <img src="assets/img/project-signalops.jpg" alt="A service dispatcher’s desk with a headset, a tablet with a job, and a screen showing calls and technicians on a map" width="1500" height="1000">
+          <div>
+            <h3>SignalOps AI, Finding the Signal in Real-World Operations</h3>
+            <p class="team">Rohan Gladson, Nico Rono<br>Co-advised with Professor Dachun Sun, <span class="nb">2026–2027</span></p>
+            <p>Imagine a busy service operation with customer calls coming in, technicians in the field, schedules changing, and jobs being updated throughout the day. SignalOps AI explores how data science and generative AI can make sense of this constant stream of information, find important patterns in operational data, and turn customer conversations into useful intelligence for the people doing the work. Students build technology around a real industry problem and interact with an industry partner.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <svg class="wave crest" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#8c0410" d="M0 92C170 28 330 14 520 44S900 104 1200 8V140H0Z"/>
+    <path fill="#fff" d="M0 104C180 44 340 34 520 60S900 118 1200 30V140H0Z"/>
+    <path fill="#333b45" d="M0 112C190 60 350 52 530 74S900 124 1200 44V140H0Z"/>
+  </svg>
+  <footer>
+    <p><strong>Statistical Artificial Intelligence Lab</strong><br>Department of Computer Science, Data Science, and Artificial Intelligence<br><a href="https://www.wpi.edu">Worcester Polytechnic Institute</a></p>
+    <p>Unity Hall 453<br>100 Institute Road<br>Worcester, MA 01609</p>
+    <p><a href="mailto:bmoraffah@wpi.edu">bmoraffah@wpi.edu</a><br><a href="https://github.com/sail-lab-wpi">GitHub</a><br><a href="https://bmoraffa.github.io/">Bahman Moraffah’s Website</a></p>
+  </footer>
+</body>
+</html>

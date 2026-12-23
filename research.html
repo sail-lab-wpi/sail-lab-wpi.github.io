@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research at SAIL</title>
+  <meta name="claude:search" content="Research directions of the Statistical Artificial Intelligence Lab: stability of diffusion sampling, Bayesian inverse problems with learned priors, discrete and constrained generation, and geometry and generalization, each with a figure and open questions.">
+  <meta name="description" content="Research directions of the Statistical Artificial Intelligence Lab: stability of diffusion sampling, Bayesian inverse problems with learned priors, discrete and constrained generation, and geometry and generalization, each with a figure and open questions.">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Content</a>
+  <header class="top">
+    <a class="brand" href="index.html"><img src="assets/img/sail-mark.png" alt="" width="280" height="228">SAIL</a>
+    <nav aria-label="Main">
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="people.html">People</a>
+      <a href="mqp.html">MQP</a>
+      <a href="publications.html">Publications</a>
+      <a href="tools.html">Tools</a>
+      <a href="resources.html">Resources</a>
+      <a href="join.html">Join</a>
+    </nav>
+  </header>
+
+  <main id="main" class="even">
+    <section class="band title">
+      <h1>Research</h1>
+      <p>We work on stability, uncertainty, posterior approximation, and constrained sampling, with applications in computational biology, biomedical signal processing, and molecular design.</p>
+      <div class="jump"><a href="#stability">Stability</a><a href="#inverse">Inverse Problems</a><a href="#discrete">Discrete and Constrained</a><a href="#geometry">Geometry and Spectra</a><a href="#applications">Applications</a></div>
+    </section>
+
+    <section class="band dir" id="stability">
+      <h2>Stability and Dynamics of Diffusion Sampling</h2>
+      <div>
+        <p>Our research examines how score estimation error, numerical discretization, and stochasticity propagate through the reverse process, why samplers that share the same marginals can follow very different paths, and when few-step sampling changes the generative process itself.</p>
+        <p>We treat the sampling path as an object of study in its own right. We work in both finite-dimensional and function-space settings, drawing on dynamical systems, stochastic analysis, and probability theory to characterize instability.</p>
+      </div>
+      <figure>
+        <img src="assets/img/direction-stability.png" alt="Sampling trajectories of a deterministic and a stochastic sampler that reach the same two modes" width="1264" height="724">
+        <figcaption>Two samplers that reach the same distribution along very different paths. Simulated with the exact score of a two-mode Gaussian mixture.</figcaption>
+      </figure>
+      <div class="rest">
+        <h3>Questions We Ask</h3>
+        <ul>
+          <li>Can two samples have similar endpoint quality but very different stability along the way?</li>
+          <li>At which denoising times is a small perturbation amplified?</li>
+          <li>When does reducing the step count stop approximating the original process and start defining a new one?</li>
+        </ul>
+        <p><strong>Our Work.</strong> <a href="publications.html#hilbert">Hilbert-Scale Stability</a> and the student project <a href="mqp.html#compass">COMPASS</a>.</p>
+      </div>
+    </section>
+
+    <section class="band dir" id="inverse">
+      <h2>Bayesian Inference and Inverse Problems with Learned Priors</h2>
+      <div>
+        <p>Our research covers posterior sampling, hierarchical models with uncertain forward operators, identifiability, and the stability of posterior diffusion in ill-posed problems.</p>
+        <p>We want uncertainty estimates that are calibrated and can be attributed to their sources, and we are careful about what a given sampler does and does not guarantee.</p>
+      </div>
+      <figure>
+        <img src="assets/img/direction-inverse.png" alt="A signal reconstructed from blurred noisy measurements with a posterior mean and a ninety percent interval" width="1243" height="637">
+        <figcaption>Recovering a signal from blurred and noisy measurements, with an interval that widens where the data say little. Simulated linear inverse problem with a Gaussian prior.</figcaption>
+      </figure>
+      <div class="rest">
+        <h3>Questions We Ask</h3>
+        <ul>
+          <li>When a learned score is accurate only in a weak norm, in which norms is the reconstruction still stable?</li>
+          <li>How do we sample a posterior when the forward model and the prior are themselves uncertain?</li>
+          <li>How much of the posterior variance comes from the signal, the measurement model, and the prior?</li>
+        </ul>
+        <p><strong>Our Work.</strong> <a href="publications.html#hilbert">Hilbert-Scale Stability</a>, <a href="publications.html#lucid">LUCID</a>, <a href="publications.html#vamp">VAMP-Diff</a>, <a href="publications.html#ppg">a survey of generative models for photoplethysmography</a>, and <a href="publications.html#lineage">Lineage Diffusion Models</a>.</p>
+      </div>
+    </section>
+
+    <section class="band dir" id="discrete">
+      <h2>Discrete and Constrained Generative Models</h2>
+      <div>
+        <p>The question we keep returning to is how structural constraints interact with the stochastic dynamics of a generative model. We study the difference between constraining only the final output and constraining every step of the sampling trajectory, the distortion of the target distribution that results, and the cost of maintaining feasibility along the way.</p>
+        <p>We draw on Markov processes, Doob transforms, spectral theory, and combinatorial analysis to build constrained samplers that preserve the intended target distribution and respect domain-specific requirements.</p>
+      </div>
+      <figure>
+        <img src="assets/img/direction-constrained.png" alt="Random paths that end inside a constraint set, some of which leave the set along the way" width="1254" height="608">
+        <figcaption>Every path shown ends inside the constraint set, but only the blue ones stay inside at every step. Constraining the output and constraining the path give different distributions. Simulated random walks.</figcaption>
+      </figure>
+      <div class="rest">
+        <h3>Questions We Ask</h3>
+        <ul>
+          <li>How do the distributions differ when a constraint is enforced on the whole path and when it is enforced only at the end?</li>
+          <li>For which constraints and noise processes is enforcing the path costly?</li>
+        </ul>
+        <p><strong>Our Work.</strong> <a href="publications.html#tunneling">Constraint Tunneling</a>, on the price of path feasibility in discrete diffusion.</p>
+      </div>
+    </section>
+
+    <section class="band dir" id="geometry">
+      <h2>Geometry, Spectral Structure, and Generalization</h2>
+      <div>
+        <p>Our research analyzes the Fourier and spectral structure of diffusion processes and learned scores, the geometry of data manifolds and learned latent spaces, and the low-noise regime where reverse dynamics depart from Gaussian behavior and a model either generalizes or memorizes its training data.</p>
+        <p>We also study flow matching and Schrödinger bridges as alternative transport maps, and compare their geometry and stability with those of diffusion.</p>
+      </div>
+      <figure>
+        <img src="assets/img/direction-spectral.png" alt="Four panels of a random texture that gains finer and finer detail" width="1520" height="436">
+        <figcaption>Coarse structure appears first and fine detail last. A simulated random field with a power-law spectrum, shown through low-pass filters of increasing bandwidth.</figcaption>
+      </figure>
+      <div class="rest">
+        <h3>Questions We Ask</h3>
+        <ul>
+          <li>How is information destroyed and recovered across frequencies, and what does that imply for what a model learns first?</li>
+          <li>When does a model generalize, and when does it memorize?</li>
+        </ul>
+        <p><strong>Our Work.</strong> <a href="publications.html#fourier">Fourier Analysis of Diffusion Models</a>, a survey with an <a href="https://sail-lab-wpi.github.io/fourier-diffusion-survey/">interactive companion</a>.</p>
+      </div>
+    </section>
+
+    <section class="band" id="applications">
+      <h2>Applications</h2>
+      <div class="cols3">
+        <div><h3>Physiological Signals and Imaging</h3><p>Reconstructing ECG from PPG and modeling photoplethysmography, with uncertainty that can be attributed to its sources, and inverse problems in medical imaging.</p></div>
+        <div><h3>Cells</h3><p>Recovering cellular states, lineages, and heterogeneous cell populations from complex biological measurements.</p></div>
+        <div><h3>Molecules</h3><p>Designing graphs and molecules under structural constraints.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <svg class="wave crest" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#8c0410" d="M0 92C170 28 330 14 520 44S900 104 1200 8V140H0Z"/>
+    <path fill="#fff" d="M0 104C180 44 340 34 520 60S900 118 1200 30V140H0Z"/>
+    <path fill="#333b45" d="M0 112C190 60 350 52 530 74S900 124 1200 44V140H0Z"/>
+  </svg>
+  <footer>
+    <p><strong>Statistical Artificial Intelligence Lab</strong><br>Department of Computer Science, Data Science, and Artificial Intelligence<br><a href="https://www.wpi.edu">Worcester Polytechnic Institute</a></p>
+    <p>Unity Hall 453<br>100 Institute Road<br>Worcester, MA 01609</p>
+    <p><a href="mailto:bmoraffah@wpi.edu">bmoraffah@wpi.edu</a><br><a href="https://github.com/sail-lab-wpi">GitHub</a><br><a href="https://bmoraffa.github.io/">Bahman Moraffah’s Website</a></p>
+  </footer>
+</body>
+</html>
